@@ -45,7 +45,7 @@ export default defineConfig({
   },
   server: {
     port,
-    host: "0.0.0.0",
+    host: "localhost",
     allowedHosts: true,
     fs: {
       strict: true,
